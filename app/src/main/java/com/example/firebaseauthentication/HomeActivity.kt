@@ -73,6 +73,13 @@ class HomeActivity : AppCompatActivity() {
         tv_longitude = findViewById(R.id.tv_longitude_value)
         btn_get_location = findViewById(R.id.btn_get_location)
         btn_open_maps = findViewById(R.id.btn_open_maps)
+        val btn_daftar_users = findViewById<Button>(R.id.btn_daftar_users)
+
+        // Set onclick event ke btn_daftar_users, mengarah ke UsersActivity
+        btn_daftar_users.setOnClickListener {
+            val usersIntent = Intent(this, UsersActivity::class.java)
+            startActivity(usersIntent)
+        }
 
 
         // Inisialisasi auth object dari firebase
